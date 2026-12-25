@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey folks, I'm SnailOfRampantBlizzard 🪐
 
-<!--
-**SnailOfRampantBlizzard/SnailOfRampantBlizzard** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer who is into hot sauce and film photography
 
-Here are some ideas to get you started:
+Hey there — Android developer • C++ & Python • Norwegian native, Croatian speaker • fishing & board games 🏔️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Who am I:** Software developer · R.
+
+**Tech I use:** `Java` · `TypeScript & Next.js` · `C++ & Python` · `Haskell` · `Go` · `PHP`
+
+**On my radar:** performance and databases
+
+**Right now:** Exploring Python; Around Morocco; Learning Scala and Perl.
+
+---
+
+_There are only two hard things in computer science: cache invalidation and naming things. — Phil Karlton_
